@@ -4,4 +4,4 @@ Here are links to:
 - [plots about store attributes](https://github.com/woctezuma/steam-api/blob/master/plots/README.md),
 - [plots about categories and genres](https://github.com/woctezuma/steam-api/blob/master/plots_categories_and_genres/README.md).
 
-![t-SNE plot of Steam categories and genres](tag_map.png)
+![t-SNE plot of Steam categories and genres](https://github.com/woctezuma/steam-api/tag_map.png)
