@@ -1,4 +1,4 @@
-# Plots
+# Plots of store attributes
 
 [[/plots/num_releases.png|Number of game releases]]
 [[/plots/average_num_metacritic.png|Average Metacritic score]]

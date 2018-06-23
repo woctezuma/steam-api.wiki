@@ -1,4 +1,4 @@
-# Plots with 95% confidence interval
+# Plots of store attributes with 95% confidence interval
 
 [[/plots_with_confidence_interval/num_releases.png|Number of game releases]]
 [[/plots_with_confidence_interval/average_num_metacritic.png|Average Metacritic score]]
