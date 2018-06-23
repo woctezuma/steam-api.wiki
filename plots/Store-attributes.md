@@ -1,22 +1,22 @@
 # Plots
 
 [[/plots/num_releases.png|Number of game releases]]
-![Average Metacritic score](/plots/average_num_metacritic.png)
-![Average number of DLC](/plots/average_num_dlc.png)
-![Average number of achievements](/plots/average_num_achievements.png)
-![Average number of recommendations](/plots/average_num_recommendations.png)
-![Average price](/plots/average_price.png)
-![Median Metacritic score](/plots/median_num_metacritic.png)
-![Median number of achievements](/plots/median_num_achievements.png)
-![Median number of recommendations](/plots/median_num_recommendations.png)
-![Median price](/plots/median_price.png)
-![Proportion of games featuring a demo](/plots/proportion_demos.png)
-![Proportion of games requiring a third-party account](/plots/proportion_ext_user_account_notice.png)
-![Proportion of games supporting Linux](/plots/proportion_linux_support.png)
-![Proportion of games supporting Mac](/plots/proportion_mac_support.png)
-![Proportion of games supporting Windows](/plots/proportion_windows_support.png)
-![Proportion of games supporting controller](/plots/proportion_controller_support.png)
-![Proportion of games using a third-party DRM](/plots/proportion_drm_support.png)
-![Proportion of games using a third-party DRM starting in 2016](/plots/proportion_drm_support_from_2016.png)
-![Number of games using a third-party DRM starting in 2016](/plots/sum_num_drm_support_from_2016.png)
-![Proportion of games with a check of player age](/plots/proportion_required_age.png)
+[[/plots/average_num_metacritic.png|Average Metacritic score]]
+[[/plots/average_num_dlc.png|Average number of DLC]]
+[[/plots/average_num_achievements.png|Average number of achievements]]
+[[/plots/average_num_recommendations.png|Average number of recommendations]]
+[[/plots/average_price.png|Average price]]
+[[/plots/median_num_metacritic.png|Median Metacritic score]]
+[[/plots/median_num_achievements.png|Median number of achievements]]
+[[/plots/median_num_recommendations.png|Median number of recommendations]]
+[[/plots/median_price.png|Median price]]
+[[/plots/proportion_demos.png|Proportion of games featuring a demo]]
+[[/plots/proportion_ext_user_account_notice.png|Proportion of games requiring a third-party account]]
+[[/plots/proportion_linux_support.png|Proportion of games supporting Linux]]
+[[/plots/proportion_mac_support.png|Proportion of games supporting Mac]]
+[[/plots/proportion_windows_support.png|Proportion of games supporting Windows]]
+[[/plots/proportion_controller_support.png|Proportion of games supporting controller]]
+[[/plots/proportion_drm_support.png|Proportion of games using a third-party DRM]]
+[[/plots/proportion_drm_support_from_2016.png|Proportion of games using a third-party DRM starting in 2016]]
+[[/plots/sum_num_drm_support_from_2016.png|Number of games using a third-party DRM starting in 2016]]
+[[/plots/proportion_required_age.png|Proportion of games with a check of player age]]
