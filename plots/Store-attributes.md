@@ -1,6 +1,6 @@
 # Plots
 
-![Number of game releases](/plots/num_releases.png)
+[[/plots/num_releases.png|Number of game releases]]
 ![Average Metacritic score](/plots/average_num_metacritic.png)
 ![Average number of DLC](/plots/average_num_dlc.png)
 ![Average number of achievements](/plots/average_num_achievements.png)
