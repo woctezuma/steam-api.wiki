@@ -6,4 +6,4 @@ Here are links to:
 
 Below is a map of Steam tags:
 
-![t-SNE plot of Steam categories and genres](https://github.com/woctezuma/steam-api/blob/master/tag_map.png)
+![t-SNE plot of Steam categories and genres](tag_map.png)
